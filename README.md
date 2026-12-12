@@ -1,4 +1,4 @@
-# OpenGL Screen Overlay (Delphi Win64)
+# OpenGL Screen Overlay (Delphi x86 / x64)
 
 Набор модулей для создания аппаратно-ускоренного прозрачного оверлея поверх игр и любых других окон с использованием **OpenGL (WGL) + GDI / Win32 API**.
 
